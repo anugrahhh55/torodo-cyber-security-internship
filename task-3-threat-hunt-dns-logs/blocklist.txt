@@ -1,0 +1,9 @@
+# Block at both resolvers (H1 beacon, H2 resolved DGA names, H3 tunnel, H4 entry points)
+cdn-mirror-sync.example
+bzd4oepvbncride.example
+vxecauqwrzert.example
+ijskfrgluefp.example
+cloudsync-backup.example
+ghatpaht-refunds.example
+quickfile-share.example
+invoice-viewer-pro.example
